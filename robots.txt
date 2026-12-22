@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://abdalahafalat.store/sitemap.xml
+Sitemap: https://fars-hafalat.com/sitemap.xml
